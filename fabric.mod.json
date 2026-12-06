@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "pocketvm", "version": "${version}",
+  "name": "PocketVM", "description": "A lightweight Linux-inspired desktop simulation for Minecraft 1.16.3.",
+  "authors": ["DarkPlayz"], "license": "MIT", "environment": "client",
+  "entrypoints": {"main": ["com.darkplayz.pocketvm.PocketVM"]},
+  "depends": {"fabricloader": ">=0.11.3", "fabric": "*", "minecraft": "1.16.3", "java": ">=8"}
+}
